@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Digital - Sabor do Sertão</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cardápio Digital - Sabor do Sertão</h1>
+    <button class="toggle-button" onclick="toggleMenu()">Esconder Cardápio</button>
+    <div class="menu-container" id="menu">
+        <div class="menu-section pratos-principais">
+            <h2>Pratos Principais</h2>
+            <div class="menu-item" id="item-feijoada">
+                <img src="imagens/feijoada.jpg" alt="Feijoada">
+                <div class="item-details">
+                    <h3>Feijoada Completa</h3>
+                    <p>Feijão preto com carnes variadas, acompanhado de arroz, couve refogada, farofa e laranja.</p>
+                    <p class="item-price">R$ 45,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-feijoada')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-feijoada')">Mostrar Feijoada</button>
+            <div class="menu-item" id="item-moqueca">
+                <img src="imagens/moqueca.jpg" alt="Moqueca">
+                <div class="item-details">
+                    <h3>Moqueca Baiana</h3>
+                    <p>Peixe e camarão cozidos com leite de coco, azeite de dendê, pimentões e coentro.</p>
+                    <p class="item-price">R$ 60,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-moqueca')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-moqueca')">Mostrar Moqueca</button>
+            <div class="menu-item" id="item-carne-sol">
+                <img src="imagens/carne-de-sol.jpg" alt="Carne de Sol">
+                <div class="item-details">
+                    <h3>Carne de Sol com Macaxeira</h3>
+                    <p>Carne de sol grelhada, servida com macaxeira frita e vinagrete.</p>
+                    <p class="item-price">R$ 38,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-carne-sol')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-carne-sol')">Mostrar Carne de Sol</button>
+        </div>
+        <div class="menu-section bebidas">
+            <h2>Bebidas</h2>
+            <div class="menu-item" id="item-caipirinha">
+                <img src="imagens/caipirinha.jpg" alt="Caipirinha">
+                <div class="item-details">
+                    <h3>Caipirinha</h3>
+                    <p>Clássica bebida brasileira com cachaça, limão, açúcar e gelo.</p>
+                    <p class="item-price">R$ 15,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-caipirinha')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-caipirinha')">Mostrar Caipirinha</button>
+            <div class="menu-item" id="item-guarana">
+                <img src="imagens/guaranajesus.jpg" alt="Guaraná">
+                <div class="item-details">
+                    <h3>Guaraná Jesus</h3>
+                    <p>Refrigerante típico brasileiro com sabor doce e único.</p>
+                    <p class="item-price">R$ 8,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-guarana')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-guarana')">Mostrar Guaraná</button>
+            <div class="menu-item" id="item-agua-coco">
+                <img src="imagens/beneficios-agua-coco.jpg" alt="Água de Coco">
+                <div class="item-details">
+                    <h3>Água de Coco</h3>
+                    <p>Água de coco natural, gelada e refrescante.</p>
+                    <p class="item-price">R$ 10,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-agua-coco')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-agua-coco')">Mostrar Água de Coco</button>
+        </div>
+        <div class="menu-section sobremesas">
+            <h2>Sobremesas</h2>
+            <div class="menu-item" id="item-acai">
+                <img src="imagens/tigela-de-acai.jpg" alt="Açaí">
+                <div class="item-details">
+                    <h3>Açaí na Tigela</h3>
+                    <p>Açaí cremoso com granola, banana e leite condensado.</p>
+                    <p class="item-price">R$ 18,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-acai')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-acai')">Mostrar Açaí</button>
+            <div class="menu-item" id="item-pudim">
+                <img src="imagens/pudim.jpg" alt="Pudim">
+                <div class="item-details">
+                    <h3>Pudim de Leite</h3>
+                    <p>Pudim caseiro com calda de caramelo.</p>
+                    <p class="item-price">R$ 12,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-pudim')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-pudim')">Mostrar Pudim</button>
+            <div class="menu-item" id="item-tapioca-doce">
+                <img src="imagens/tapioca.jpg" alt="Tapioca Doce">
+                <div class="item-details">
+                    <h3>Tapioca Doce</h3>
+                    <p>Tapioca recheada com coco ralado e leite condensado.</p>
+                    <p class="item-price">R$ 10,00</p>
+                </div>
+                <button class="item-toggle-button" onclick="toggleItem('item-tapioca-doce')">Esconder</button>
+            </div>
+            <button class="item-show-button hidden" onclick="toggleItem('item-tapioca-doce')">Mostrar Tapioca Doce</button>
+        </div>
+    </div>
+    <div class="carousel-container" id="carousel">
+        <div class="carousel-slide">
+            <div class="carousel-item">
+                <img src="imagens/carrossel-1.jpg" alt="Restaurante 1">
+                <p>Descubra os sabores autênticos do Brasil no Sabor do Sertão!</p>
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/carrossel-3.jpg" alt="Restaurante 2">
+                <p>Uma experiência gastronômica inesquecível espera por você!</p>
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/carrssel-2.jpg" alt="Restaurante 3">
+                <p>Venha celebrar a cultura brasileira com pratos cheios de paixão!</p>
+            </div>
+        </div>
+        <button class="carousel-prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="carousel-next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+    <footer>
+        <p>Contato: (11) 91234-5678</p>
+        <p>Endereço: Rua do Sertão, 123, São Paulo, SP, Brasil</p>
+        <p>Sabor do Sertão: onde a tradição brasileira ganha vida em cada prato!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
